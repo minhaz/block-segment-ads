@@ -1,4 +1,7 @@
 # Segment Ads Block #
+
+This is not an officially supported Google product. This project is not eligible for the [Google Open Source Software Vulnerability Rewards Program](https://bughunters.google.com/open-source-security).
+
 ## What Does This Block Do For Me? ##
 
 Go beyond Google AdWords and Facebook Ads dashboards and ask any question you want about your advertising data. Load your ads data into a data warehouse with Segment and use the Facebook Ads and Google AdWords Block by Segment to analyze the performance of one or both of your ads sources.
@@ -7,7 +10,6 @@ With Looker, it’s easy to get the most out of the Segment Ads sources in your 
 * Google AdWords and Facebook Ads Performance Overview: Calculate your total spend across all of your Google AdWords campaigns. Analyze how each of your campaigns perform based on any parameter.
 * Campaign Lookup: Drill down to analyze your ads data at the campaign level.
 * Ads Source Comparison: Explore and visualize both ad sources in the same place to analyze overall campaign performance metrics
-
 
 Customize and extend the block to incorporate the website and mobile data as well as other sources you’re collecting with Segment to provide a comprehensive view of your ads performance in Looker. For example, build a custom attribution model combining click-stream data with data from ads sources to create a complete user journey.
 
